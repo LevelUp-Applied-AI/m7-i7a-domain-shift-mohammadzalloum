@@ -1,0 +1,38 @@
+=== Tier 2 Summary ===
+Total compared articles: 1033
+Agree: 458 (44.3%)
+Disagree: 575 (55.7%)
+
+Your app-review model label distribution:
+app_model_label
+negative    493
+neutral     335
+positive    205
+Name: count, dtype: int64
+
+Public model label distribution:
+public_model_label
+neutral     625
+positive    278
+negative    130
+Name: count, dtype: int64
+
+Agreement table:
+public_model  negative  neutral  positive
+app_model                                
+negative           109      339        45
+neutral             19      216       100
+positive             2       70       133
+
+High-confidence disagreements to inspect:
+article_id                                                                                                                                                                                               text_excerpt app_model_label  app_model_probability public_model_label  public_model_probability
+ NEWS_0046   LAS VEGAS, Nevada (CNN) -- Investigators searched the Las Vegas home and office of Michael Jackson's personal physician, Dr. Conrad Murray, on Tuesday morning, a Drug Enforcement Administration spokes        negative               0.872153            neutral                  0.954458
+ NEWS_0107   (CNN) -- Former Atlanta Falcons quarterback Michael Vick left a federal prison in Leavenworth, Kansas, early Wednesday, according to his publicist and the Federal Bureau of Prisons. Michael Vick, left        negative               0.887150            neutral                  0.930790
+ NEWS_0545   (CNN)  -- This Twitter thing has been coming on like gangbusters. The messaging site has been around for a couple of years, but its popularity seems to have exploded just recently. A self-admitted tec        negative               0.913769           positive                  0.870521
+ NEWS_0660   LOS ANGELES, California (CNN)  -- Rapper Kanye West and his business manager must complete 50 hours of community service in exchange for the dismissal of charges stemming from a Los Angeles airport sc        negative               0.860091            neutral                  0.922082
+ NEWS_0808   Paris, France (CNN) -- A French judge has issued an arrest warrant for U.S. cyclist Floyd Landis for allegedly hacking into the computer system of the French anti-doping agency's laboratory, the agenc        negative               0.905011            neutral                  0.874151
+ NEWS_0093 NEW YORK (CNN) -- Hip-hop artist Lil Wayne pleaded guilty Thursday to attempted criminal possession of a weapon, the Manhattan district attorney's office said. \n\nLil Wayne is expected to receive a one        negative               0.908124            neutral                  0.860325
+ NEWS_0741   LOS ANGELES, California (CNN)  -- A hearing is set for Monday in a case involving actress Lindsay Lohan after an arrest warrant was issued for her Friday, officials said. A warrant issued for Lindsay         negative               0.849103            neutral                  0.914923
+ NEWS_0836   (CNN) -- Filmmaker Michael Moore, whose new documentary "Sicko" takes on America's health care system, faced off Tuesday with CNN chief medical correspondent and practicing neurosurgeon Dr. Sanjay Gup        negative               0.924367            neutral                  0.832758
+ NEWS_0429   (CNN) -- Rapper T.I., who was sentenced to a 366-day prison sentence in March,  reported Tuesday to a federal prison complex in Forrest City, Arkansas,  according to CNN affiliate WSB-TV. T.I., left,         negative               0.899277            neutral                  0.856377
+ NEWS_0489   NEW YORK (CNN)  -- Misdemeanor assault charges have been dropped against "24" star Kiefer Sutherland in a head-butting incident at a New York City nightclub, according to Alicia Maxey Greene, spokeswo        negative               0.876549            neutral                  0.874272

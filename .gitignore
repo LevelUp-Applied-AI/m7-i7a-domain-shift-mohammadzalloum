@@ -1,15 +1,19 @@
 # Local env config — never commit secrets or your specific HF account id
 .env
 
-# CI-only smoke output (predictions.csv IS the real submission and must be committed)
+# CI-only smoke output.
+# predictions.csv IS the real submission and must be committed.
 predictions_smoke.csv
+
+# Ignore old/root inspection HTML files if generated outside outputs/
+inspect_*.html
 
 # Python
 __pycache__/
 *.pyc
 .pytest_cache/
 
-# Local
+# Local virtual environments
 .venv/
 venv/
 
@@ -17,3 +21,6 @@ venv/
 .DS_Store
 .idea/
 .vscode/
+
+# Logs
+*.log

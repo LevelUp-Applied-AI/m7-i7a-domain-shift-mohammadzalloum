@@ -1,0 +1,29 @@
+Threshold: 0.75
+Total rows: 1033
+
+Trusted: 294 (28.5%)
+Needs human review: 739 (71.5%)
+
+Confidence summary:
+count    1033.000000
+mean        0.634471
+std         0.159193
+min         0.349907
+25%         0.494522
+50%         0.609962
+75%         0.770687
+max         0.951326
+Name: predicted_probability, dtype: float64
+
+Trusted bucket by label:
+predicted_label
+negative    235
+positive     59
+Name: count, dtype: int64
+
+Needs-review bucket by label:
+predicted_label
+neutral     335
+negative    258
+positive    146
+Name: count, dtype: int64
