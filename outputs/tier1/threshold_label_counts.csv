@@ -1,0 +1,6 @@
+confidence_bucket,predicted_label,count
+needs_human_review,neutral,335
+needs_human_review,negative,258
+needs_human_review,positive,146
+trusted,negative,235
+trusted,positive,59
